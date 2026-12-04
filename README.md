@@ -6,8 +6,8 @@ The goal of this project is to provide mythological information in an organized,
 
 # Technologies Used
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
 # Website Features
